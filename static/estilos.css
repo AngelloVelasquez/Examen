@@ -1,22 +1,22 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
+    font-family: Arial, sans-serif; /* tipografia */
+    background-color: #f4f4f4; /* color gris del fondo */
+    margin: 0; /* Eliminacion de margenes y bordes blancos */
 }
 
 .container {
-    background-color: #ffffff;
-    padding: 30px;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    width: 500px;
+    background-color: #ffffff; /* color de fondo dentro de la division de clase container */
+    padding: 30px; /* evita que los textos ingresados queden apegados a los cuadros */
+    border-radius: 8px;/* redondeo de las esquinas de las cajas de texto*/
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* genera una especia de fondo en el texto (sombra) */
+    width: 500px; /* define el tamaño de la caja*/
     margin: 50px auto; /* Centra la caja horizontalmente */
     text-align: center; /* Esto centra los H2 y los Labels */
 }
 
 h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
+    font-size: 28px; /* asigna tamaño a tipografia de titulo 2 */
+    margin-bottom: 10px; /* agrega un espacio debajo del titulo 2*/
 }
 
 /* Hace que las etiquetas e inputs ocupen su propia línea y se centren */
@@ -27,12 +27,12 @@ label {
     font-size: 18px;
 }
 
-input[type="text"],
+input[type="text"], /* Se definen los tipos de datos de los inputs*/
 input[type="number"],
 input[type="password"]{
-    display: block;
-    width: 100%;          /* Un poco más angosto para que se vea ordenado */
-    margin-bottom: 2px ; /* Centra el CUADRO dentro de la caja */
+    display: block; /* le indica al password que debe comportar como un bloque solito*/
+    width: 100%;
+    margin-bottom: 2px ; /* añade espacio en la caja, centrando la caja dentro de la caja */
     padding: 10px;
     border: 2px solid #ccc;
     border-radius: 4px;
@@ -41,7 +41,7 @@ input[type="password"]{
 
 
 .btn-primary {
-    background-color: blue; /* Azul simple */
+    background-color: blue; /* Se selecciona como Azul simple */
     color: white;           /* Letras blancas */
     padding: 10px 20px;
     border: none;
@@ -49,6 +49,8 @@ input[type="password"]{
     border-radius: 5px;
     font-size: 14px;
 }
+
+/*atributos de los botonoes para los ejercicios*/
 .btn-ejercicio1, .btn-ejercicio2 {
     color: white;
     text-decoration: none;

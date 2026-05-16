@@ -2,13 +2,13 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Ejercicio 1 - Descuento compra pintura</title>
+    <title>Ejercicio 1 - Descuento compra pintura</title> <!-- se nombra como en el enunciado-->
     <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
 </head>
 <body>
-    <div class="container">
+    <div class="container"> <!-- se estructura codigo en clase container se indica -->
         <h2>Calculo de compras</h2>
-        <form action="/ejercicio1" method="POST">
+        <form action="/ejercicio1" method="POST"> <!-- se genera formulario para ir escribiendo los datos inputs -->
             <label>Ingresa tu nombre:</label>
             <input type="text" name="nombre" required><br><br>
 
@@ -21,6 +21,7 @@
             <input type="submit" value="Calcular" class="btn-primary">
         </form>
 
+        <!-- Se realiza formato de salida de los calculos realizados por main.py en phyton y el usuario pueda ver la info.   -->
         {% if nombre %}
             <div style ="margin-top:20px; text-align: left;">
                 <p>Nombre del cliente: ${{ nombre }}</p>
